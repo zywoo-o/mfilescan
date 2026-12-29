@@ -1,0 +1,7 @@
+UNIX 上机作业
+
+多进程：fork / waitpid
+多线程：pthread_create / pthread_join
+同步：mutex + condition variable
+
+	写完记得清理消息队列
