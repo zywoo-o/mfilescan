@@ -2,3 +2,6 @@
 *.o
 mfilescan
 report.txt
+
+# 视频成片体积较大，随作业提交系统单独上传，不纳入 Git 仓库
+docs/*.mp4
